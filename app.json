@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Arrow Escape",
+    "slug": "ArrowEscape",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/custom_icon.jpg",
+    "splash": {
+      "image": "./assets/custom_splash.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.neonarrowescape.game",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/custom_icon.jpg"
+      }
+    },
+    "web": {
+      "favicon": "./assets/custom_icon.jpg"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "78036659-447f-4c8f-b867-23a6a41365b6"
+      }
+    }
+  }
+}
